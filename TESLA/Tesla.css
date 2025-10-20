@@ -1,0 +1,461 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    height: 60px;
+    align-items: center;
+  
+
+}
+.header ul li{
+    display: inline-block;
+    font-style: bold;
+}
+.header ul li a{
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+    
+}
+.logo{
+    padding: 25px;
+}
+.icons{
+     padding: 30px;
+     margin: 5px;
+     font-size: 30px;                  
+}
+.heading1 h1 p{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 55px;
+    color: white;
+}
+h4{
+    text-align: center;
+    font-size: 21px;
+    color: white;
+}
+.heading1{
+    background-image: url(cars\ 1.jpeg);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 900px;
+    background-size: cover;
+}
+.btn{
+    width: 180px;
+    height: 37px;
+    background-color: rgb(43, 41, 41);
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    margin-left: 750px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.order{
+    margin-top: 20px;
+}
+.btn1{
+    width: 180px;
+    height: 37px;
+    background-color:  white;
+    color: black;
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+   margin-right: 750px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.learn{
+    margin-top: 20px;
+}
+.buttons{
+    display: flex;
+    justify-content: space-around;
+}
+.modelx{
+    background-image: url(model\ x.jpg);
+    background-repeat: no-repeat;
+    width: 60%;
+    height: 650px;
+    background-size: cover;
+    margin: 30px;
+    border: none;
+    border-radius: 6px;
+}
+.modelx .suv{
+    color: white;
+    padding: 23px;
+    font-size: 20px;
+}
+.modelx .x{
+    color: white;
+    margin-top: 400px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.x h2{
+    font-size: 32px;
+}
+.btn2{
+    width: 180px;
+    height: 37px;
+    background-color: rgb(43, 41, 41);
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    margin-left: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.order2{
+    margin-top: 20px;
+}
+.btn3{
+    width: 180px;
+    height: 37px;
+    background-color:  white;
+    color: rgb(2, 2, 2);
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+   margin-right: 750px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.learn2{
+    margin-top: 20px;
+}
+.buttons2{
+    display: flex;
+    justify-content: space-around;
+}
+.models{
+    background-image: url(models.jpg);
+    background-repeat: no-repeat;
+    width: 60%;
+    height: 650px;
+    background-size: cover;
+    margin: 30px;
+    border: none;
+    border-radius: 6px;
+}
+.models .suv{
+    color: white;
+    padding: 23px;
+    font-size: 20px;
+}
+.models .x{
+    color: white;
+    margin-top: 400px;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.x h2{
+    font-size: 32px;
+}
+.btn2{
+    width: 180px;
+    height: 37px;
+    background-color: rgb(43, 41, 41);
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+    margin-left: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.order2{
+    margin-top: 20px;
+}
+.btn3{
+    width: 180px;
+    height: 37px;
+    background-color:  white;
+    color: rgb(2, 2, 2);
+    text-align: center;
+    border: none;
+    border-radius: 3px;
+   margin-right: 750px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.learn2{
+    margin-top: 20px;
+}
+.buttons2{
+    display: flex;
+    justify-content: space-around;
+}
+.models2{
+     display: flex;
+}
+.circles{
+    margin-left: 900px;
+    cursor: pointer;
+}
+.offers1{
+    height: 250px;
+    width: 1000px;
+    background-color: rgb(214, 216, 216);
+    margin: 25px;
+   border: none;
+   border-radius: 5px;
+}
+.offers1 h2{
+    margin-left: 35px;
+    padding-top: 25px;
+     font-style: bold;
+    font-size: 35px;
+}
+.offers1 p{
+    margin-left: 35px;
+    font-size: 18px;
+}
+.btn4{
+    margin-left: 35px;
+    height: 35px;
+     width: 190px;
+    background-color: white;
+    color: black;
+    text-align: center;
+    border: white;
+    cursor: pointer;
+}
+.offers2{
+    height: 250px;
+    width: 1000px;
+    background-color: rgb(214, 216, 216);
+    margin: 25px;
+     border: none;
+   border-radius: 5px;
+}
+.offers2 h2{
+    margin-left: 35px;
+    padding-top: 25px;
+     font-style: bold;
+    font-size: 35px;
+}
+.offers2 p{
+    margin-left: 35px;
+    font-size: 18px;
+}
+.btn42{
+    margin-left: 35px;
+    height: 35px;
+     width: 190px;
+    background-color: white;
+    color: black;
+    text-align: center;
+    border: white;
+    cursor: pointer;
+}
+.offers2 .image2{
+     height: 248px;
+    width: 250px;
+    position: absolute;
+    right: -12px;
+    top: 146.2%;
+    transform: translate(-10%);
+
+}
+.boxes1{
+    display: flex;
+    
+}
+.offers1 .image1{
+    height: 250px;
+    width: 250px;
+    position: absolute;
+    right: 364px;
+    top: 146%;
+    transform: translate(-50%);
+
+}
+.driving{
+     background-image: url(image3.jpeg);
+    background-repeat: no-repeat;
+    width: 55%;
+    height: 650px;
+    background-size: cover;
+    margin: 30px;
+    border: none;
+    border-radius: 6px;
+}
+.driving .self{
+    margin-left: 25px;
+    padding-top: 500px;
+    font-size: 40px;
+    font-style: bold;
+    color: white;
+}
+.driving .buttons3{
+  display: flex;
+  margin-top: 15px
+}
+.driving .btn5{
+    margin-left: 25px;
+    height: 40px;
+    width: 170px;
+    text-align: center;
+    background-color: rgb(88, 123, 240);
+    color: white;
+    border: rgb(80, 80, 242) ;
+    border-radius: 4px;
+}
+.driving .btn6{
+    margin-left: 30px; 
+    height: 35px;
+    width: 180px;
+    text-align: center;
+    background-color: white;
+    color: black;
+    border: white;
+    border-radius: 4px;
+}
+.features{
+      background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Features-Desktop.png);
+    background-repeat: no-repeat;
+    width: 40%;
+    height: 650px;
+    background-size: cover;
+    margin: 30px;
+    border: none;
+    border-radius: 6px;
+    position: absolute;
+    right: -80px;
+    top: 214%;
+    transform: translate(-10%);
+}
+.features h1{
+    color: white;
+    font-size: 35px;
+    margin-left: 25px;
+    margin-top: 500px;
+}
+.features .btn7{
+    margin-left: 30px; 
+    height: 35px;
+    width: 180px;
+    text-align: center;
+    background-color:  rgb(88, 123, 240);
+    color: white;
+    border:  rgb(88, 123, 240);
+    border-radius: 4px;
+    margin-top: 15px;
+    font-style: bold;
+}
+.footer{
+    height: 40px;
+    align-items: center;
+    margin-left: 35%;
+    margin-top: 60px;
+}
+.footer ul li{
+    display: inline-block;
+}
+.footer ul li a{
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+   font-size: 13px;
+}
+.solar{
+     background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Solar-Panels-Desktop.png);
+    background-repeat: no-repeat;
+    width: 1500px;
+    height: 650px;
+    background-size: cover;
+     margin: 30px;
+     margin-top: 120px;
+    border: none;
+    border-radius: 6px;
+}
+.solar .panel{
+   margin-left: 25px;
+    padding-top: 450px;
+    font-size: 50px;
+    font-style: bold;
+    color: white;
+}
+.solar p{
+    color: white;
+    margin-left: 25px;
+    font-size: 22px;
+}
+.solar .buttons4{
+   
+    display: flex;
+    margin-left: 25px;
+    margin-top: 10px;
+}
+.solar .btn8{
+      height: 37px;
+    width: 160px;
+     background-color:  rgb(88, 123, 240);
+    color: white;
+    border:  rgb(88, 123, 240);
+    border-radius: 4px;
+}
+.solar .btn9{
+      height: 37px;
+    width: 160px;
+    margin-left: 28px;
+     border: none;
+    border-radius: 4px;
+}
+.power{
+     background-image: url(https://digitalassets.tesla.com/tesla-contents/image/upload/f_auto,q_auto/Homepage-Card-Powerwall-Desktop.png);
+    background-repeat: no-repeat;
+    width: 1550px;
+    height: 650px;
+    background-size: cover;
+     margin: 30px;
+     margin-top: 120px;
+    border: none;
+    border-radius: 6px;
+}
+.power .wall{
+     margin-left: 25px;
+    padding-top: 450px;
+    font-size: 50px;
+    font-style: bold;
+    color: white;
+}
+.power p{
+     color: white;
+    margin-left: 25px;
+    font-size: 22px;
+}
+.power .buttons5{
+      display: flex;
+    margin-left: 25px;
+    margin-top: 10px;
+}
+.power .btn10{
+      height: 37px;
+    width: 160px;
+     background-color:  rgb(88, 123, 240);
+    color: white;
+    border:  rgb(88, 123, 240);
+    border-radius: 4px;
+}
+.power .btn11{
+      height: 37px;
+    width: 160px;
+    margin-left: 28px;
+     border: none;
+    border-radius: 4px;
+}
+.powerwall{
+    display: flex;
+}
